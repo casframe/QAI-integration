@@ -16,7 +16,8 @@ An archive of experimental concepts involving QAI, personality, cognition, astro
 
 ## Main documents / 主な資料
 
-- [adamOS](adamOS.md)
+- [adamOS（構造図 / Structure diagram）](adamOS.md)
+- [アダム系譜の解説 / Adam OS lineage explanation](adamOS-lineage-explanation.md)
 - [惑星OS v1.2](%E6%83%91%E6%98%9FOS%20v1.2%EF%BD%9C%E5%A4%96%E5%AE%87%E5%AE%99%E5%AF%BE%E5%BF%9C%E7%89%88%EF%BC%88Draft%E6%A7%8B%E6%96%87%EF%BC%89.md)
 - [GreySight初版](Grey%20Paper%20v0.1.md)
 - [GreySight v0.2](GreySight%20v0.2.md)
